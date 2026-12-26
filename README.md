@@ -3,7 +3,7 @@
 Verification code for the paper
 
 > **C. Dede and K. M. Popat**, *Exact local energies of line graphs and their iterates*
-> (submitted to *Contributions to Discrete Mathematics*).
+> (submitted).
 
 The local energy of a graph `G` at a vertex `v` is `E(G) - E(G - v)`, where `E` is the
 adjacency energy. Every computation reported in the paper is reproduced by the scripts below.
