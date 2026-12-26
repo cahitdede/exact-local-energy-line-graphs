@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "exact-local-energy-line-graphs: verification code"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Dede
+    given-names: Cahit
+    affiliation: "Selçuk University"
+  - family-names: Popat
+    given-names: Kalpesh M.
+    affiliation: "Saurashtra University"
+repository-code: "https://github.com/USERNAME/exact-local-energy-line-graphs"
+preferred-citation:
+  type: article
+  title: "Exact local energies of line graphs and their iterates"
+  authors:
+    - family-names: Dede
+      given-names: Cahit
+    - family-names: Popat
+      given-names: Kalpesh M.
+  journal: "Contributions to Discrete Mathematics"
+  status: submitted

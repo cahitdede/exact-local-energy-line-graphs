@@ -1,0 +1,20 @@
+order 2: 1 connected graphs, exceptions []
+order 3: 2 connected graphs, exceptions []
+order 4: 6 connected graphs, exceptions []
+order 5: 21 connected graphs, exceptions []
+order 6: 112 connected graphs, exceptions []
+order 7: 853 connected graphs, exceptions []
+order 8: 11117 connected graphs, exceptions so far []
+order 9: 261080 connected graphs, exceptions so far []
+TOTAL connected graphs of order 2..9 scanned: 273192; constant local energy but not walk-regular: []
+line graphs L(H), H connected on <= 8 vertices: 66 are connected, not walk-regular and have constant local energy
+  values taken: [4.0]
+  smallest orders (|V(L(H))|, |V(H)|, value, degrees of H):
+    (14, 6, 4.0, [4, 4, 5, 5, 5, 5])
+    (18, 7, 4.0, [4, 4, 5, 5, 6, 6, 6])
+    (18, 7, 4.0, [5, 5, 5, 5, 5, 5, 6])
+    (19, 7, 4.0, [4, 5, 5, 6, 6, 6, 6])
+    (19, 7, 4.0, [5, 5, 5, 5, 6, 6, 6])
+    (20, 7, 4.0, [5, 5, 6, 6, 6, 6, 6])
+    (21, 8, 4.0, [4, 4, 4, 5, 5, 6, 7, 7])
+    (21, 8, 4.0, [4, 4, 5, 5, 5, 5, 7, 7])

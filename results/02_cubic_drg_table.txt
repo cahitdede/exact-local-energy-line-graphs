@@ -1,0 +1,39 @@
+K4             n=   4 {3;1}  ell(L(G)) = 1.527864045000421   [check on graph: min=1.5278640450004 max=1.5278640450004 distinct=1]
+               S_G(mu) = mu**2 - 6*mu + 4
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 2)
+K33            n=   6 {3,2;1,3}  ell(L(G)) = 2.876894374382339   [check on graph: min=2.8768943743823 max=2.8768943743823 distinct=1]
+               S_G(mu) = mu**2 - 7*mu + 8
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 3)
+Petersen       n=  10 {3,2;1,1}  ell(L(G)) = 3.021422856379842   [check on graph: min=3.0214228563798 max=3.0214228563798 distinct=1]
+               S_G(mu) = mu**3 - 9*mu**2 + 20*mu - 8
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 4)*(mu - 1)
+Cube Q3        n=   8 {3,2,1;1,2,3}  ell(L(G)) = 2.193576148176893   [check on graph: min=2.1935761481769 max=2.1935761481769 distinct=1]
+               S_G(mu) = mu**3 - 10*mu**2 + 28*mu - 20
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 4)*(mu - 2)
+Heawood        n=  14 {3,2,2;1,1,3}  ell(L(G)) = 2.473607762947621   [check on graph: min=2.4736077629476 max=2.4736077629476 distinct=1]
+               S_G(mu) = mu**3 - 10*mu**2 + 27*mu - 16
+               active Q-eigenvalues: roots of (mu - 6)*(mu**2 - 6*mu + 7)
+Pappus         n=  18 {3,2,2,1;1,1,2,3}  ell(L(G)) = 2.879298444688513   [check on graph: min=2.8792984446885 max=2.8792984446885 distinct=1]
+               S_G(mu) = (mu - 4)*(mu**3 - 9*mu**2 + 20*mu - 10)
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 3)*(mu**2 - 6*mu + 6)
+Coxeter        n=  28 {3,2,2,1;1,1,1,2}  ell(L(G)) = 2.399080054115958   [check on graph: min=2.3990800541160 max=2.3990800541160 distinct=1]
+               S_G(mu) = mu**5 - 15*mu**4 + 80*mu**3 - 182*mu**2 + 164*mu - 40
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 5)*(mu - 2)*(mu**2 - 4*mu + 2)
+Tutte 8-cage   n=  30 {3,2,2,2;1,1,1,3}  ell(L(G)) = 3.156121544212023   [check on graph: min=3.1561215442120 max=3.1561215442120 distinct=1]
+               S_G(mu) = mu**4 - 13*mu**3 + 55*mu**2 - 83*mu + 32
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 5)*(mu - 3)*(mu - 1)
+Dodecahedron   n=  20 {3,2,1,1,1;1,1,1,2,3}  ell(L(G)) = 3.164230839476661   [check on graph: min=3.1642308394766 max=3.1642308394767 distinct=1]
+               S_G(mu) = mu**6 - 18*mu**5 + 123*mu**4 - 398*mu**3 + 620*mu**2 - 420*mu + 96
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 4)*(mu - 3)*(mu - 1)*(mu**2 - 6*mu + 4)
+Desargues      n=  20 {3,2,2,1,1;1,1,2,2,3}  ell(L(G)) = 2.366056583478018   [check on graph: min=2.3660565834780 max=2.3660565834780 distinct=1]
+               S_G(mu) = mu**5 - 16*mu**4 + 93*mu**3 - 238*mu**2 + 256*mu - 88
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 5)*(mu - 4)*(mu - 2)*(mu - 1)
+Tutte 12-cage  n= 126 {3,2,2,2,2,2;1,1,1,1,1,3}  ell(L(G)) = 2.791111163136265   [check on graph: min=2.7911111631362 max=2.7911111631364 distinct=1]
+               S_G(mu) = mu**6 - 19*mu**5 + 138*mu**4 - 478*mu**3 + 801*mu**2 - 579*mu + 128
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 3)*(mu**2 - 6*mu + 3)*(mu**2 - 6*mu + 7)
+Biggs-Smith    n= 102 {3,2,2,2,1,1,1;1,1,1,1,1,1,3}  ell(L(G)) = 2.745646637851160
+               S_G(mu) = mu**8 - 25*mu**7 + 258*mu**6 - 1421*mu**5 + 4510*mu**4 - 8306*mu**3 + 8471*mu**2 - 4216*mu + 720
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 5)*(mu - 3)*(mu**2 - 7*mu + 8)*(mu**3 - 6*mu**2 + 9*mu - 3)
+Foster         n=  90 {3,2,2,2,2,1,1,1;1,1,1,1,2,2,2,3}  ell(L(G)) = 2.472085844941821   [check on graph: min=2.4720858449418 max=2.4720858449419 distinct=1]
+               S_G(mu) = mu**8 - 25*mu**7 + 258*mu**6 - 1420*mu**5 + 4495*mu**4 - 8227*mu**3 + 8302*mu**2 - 4104*mu + 736
+               active Q-eigenvalues: roots of (mu - 6)*(mu - 5)*(mu - 4)*(mu - 3)*(mu - 2)*(mu - 1)*(mu**2 - 6*mu + 3)

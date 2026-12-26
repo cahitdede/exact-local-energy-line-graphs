@@ -1,0 +1,13 @@
+Chang graph (switching set 4K2): spectrum {np.float64(-2.0): 20, np.float64(4.0): 7, np.float64(12.0): 1}, walk-regular True, isomorphic to T(8): False
+    triangles inside N(u): {32: 4, 36: 24}  -> not vertex-transitive; local energy in [4.000000000000, 4.000000000000]
+Chang graph (switching set C8): spectrum {np.float64(-2.0): 20, np.float64(4.0): 7, np.float64(12.0): 1}, walk-regular True, isomorphic to T(8): False
+    triangles inside N(u): {34: 24, 36: 4}  -> not vertex-transitive; local energy in [4.000000000000, 4.000000000000]
+Chang graph (switching set C3+C5): spectrum {np.float64(-2.0): 20, np.float64(4.0): 7, np.float64(12.0): 1}, walk-regular True, isomorphic to T(8): False
+    triangles inside N(u): {33: 10, 35: 18}  -> not vertex-transitive; local energy in [4.000000000000, 4.000000000000]
+K6 - e: min over f of lambda_min(Q(K6 - e - f)) = 2.0
+    f=(0, 2): lambda_min = 2.000000000000; char. poly of Q = (x - 9)*(x - 4)**3*(x - 3)*(x - 2)
+    f=(0, 3): lambda_min = 2.000000000000; char. poly of Q = (x - 9)*(x - 4)**3*(x - 3)*(x - 2)
+    f=(0, 4): lambda_min = 2.000000000000; char. poly of Q = (x - 9)*(x - 4)**3*(x - 3)*(x - 2)
+L(K6 - e): order 14, degrees [7, 8], local energy in [4.000000000000, 4.000000000000], E = 32.000000000000, walk-regular False
+    Rada's correction constant kappa = E/n - c/2 = 0.285714285714 (= 2/7), adjusted local energy E/n = 2.285714285714
+Octahedron K_(2,2,2) = L(K4): local energy 1.527864045000 (6 - 2 sqrt 5 = 1.527864045000); L(K_(2,2,2)): 2.719953066215
