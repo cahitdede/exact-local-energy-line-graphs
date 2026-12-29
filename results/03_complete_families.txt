@@ -24,7 +24,7 @@ Theorem 5.2: L(K_{p,q})
    p=q=5: direct 4.0000000000000  closed form 4.0000000000000
    p=q=6: direct 4.0000000000000  closed form 4.0000000000000
    p=q=7: direct 4.0000000000000  closed form 4.0000000000000
-Proposition 5.3: spectrum of L^k(K_n)
+Supplementary (known result, Sachs; Ramane et al.): spectrum of L^k(K_n)
    n=4 k=1 |V|=   6: matches = True
    n=4 k=2 |V|=  12: matches = True
    n=4 k=3 |V|=  36: matches = True
@@ -34,16 +34,16 @@ Proposition 5.3: spectrum of L^k(K_n)
    n=6 k=2 |V|=  60: matches = True
    n=6 k=3 |V|= 420: matches = True
    n=7 k=2 |V|= 105: matches = True
-Theorem 5.4: L^k(K_n) local energies
+Corollary 7.5: L^k(K_n) local energies
    n=3: k=1: 2.0000000000  k=2: 2.0000000000  k=3: 2.0000000000  k=4: 2.0000000000
    n=4: k=1: 1.5278640450  k=2: 2.7199530662  k=3: 4.0000000000  k=4: 4.0000000000
    n=5: k=1: 3.2554373535  k=2: 4.0000000000  k=3: 4.0000000000  k=4: 4.0000000000
    n=6: k=1: 4.0000000000  k=2: 4.0000000000
    n=7: k=1: 4.0000000000  k=2: 4.0000000000
    L^2(K_4) = L(K_{2,2,2}): S = mu**3 - 12*mu**2 + 38*mu - 32  ell = 2*mu_1 = 2.7199530662147104
-Example 4.6: G = L(K_6) = T(6), srg(15,8,4,4)
+Supplementary: G = L(K_6) = T(6), srg(15,8,4,4)
    S = mu**3 - 30*mu**2 + 270*mu - 720  roots: [4.89275, 9.32299, 15.78426]
-Remark 4.5: triangular prism K_3 x K_2
+Example 4.3: triangular prism K_3 x K_2
    walk-regular: True
    triangle edges: [2.822524893844]  exact 8 - sqrt(14 + 2 sqrt 41) = 2.8225248938439407
    rung edges    : [2.876894374382]  exact 7 - sqrt 17 = 2.8768943743823394

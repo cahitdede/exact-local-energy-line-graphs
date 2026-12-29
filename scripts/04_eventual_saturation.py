@@ -1,5 +1,5 @@
-"""Theorem 6.2, Remark 6.3 and Corollary 6.6: saturation profiles k -> (min, max) of the
-local energies of L^k(G), computed with Lemma 2.4 on L^{k-1}(G)."""
+"""Theorem 7.2, Proposition 7.3, Remark 7.4 and Corollary 7.6: saturation profiles k -> (min, max) of the
+local energies of L^k(G), computed with Lemma 2.3 on L^{k-1}(G)."""
 import itertools
 import os
 import sys
@@ -26,7 +26,7 @@ def coxeter_graph():
 
 
 def cubic_test():
-    """Remark 6.3: L^2(G) is not saturated for each cubic graph tested."""
+    """Proposition 7.3: L^2(G) is not saturated for each cubic graph tested."""
     cubic = [nx.complete_graph(4), nx.complete_bipartite_graph(3, 3), nx.petersen_graph(),
              nx.hypercube_graph(3), nx.heawood_graph(), nx.pappus_graph(), coxeter_graph(),
              nx.LCF_graph(30, [-13, -9, 7, -7, 9, 13], 5), nx.dodecahedral_graph(),
@@ -56,13 +56,13 @@ def main():
     sub.remove_edge(0, 1)
     nx.add_path(sub, [0, "a", "b", 1])
     cases = [
-        ("K5        (d(u)+d(v)=8; Thm 6.2(a) sharp)", nx.complete_graph(5), 3),
-        ("K4        (d(u)+d(v)=6; Thm 6.2(b) sharp)", nx.complete_graph(4), 4),
+        ("K5        (d(u)+d(v)=8; Thm 7.2(a) sharp)", nx.complete_graph(5), 3),
+        ("K4        (d(u)+d(v)=6; Thm 7.2(b) sharp)", nx.complete_graph(4), 4),
         ("K_{2,4}   (d(u)+d(v)=6, delta=2; (b) sharp)", nx.complete_bipartite_graph(2, 4), 4),
         ("random cubic, 12 vertices, seed 7 ((b) sharp)", nx.random_regular_graph(3, 12, seed=7), 3),
-        ("K6 - e    (non-regular, Example 7.4)", K6e, 3),
-        ("K5 - e    (non-regular, Corollary 6.6)", K5e, 3),
-        ("K4 with one edge subdivided twice (tau=2; Thm 6.2(c) gives k>=5)", sub, 4),
+        ("K6 - e    (non-regular, Example 8.2)", K6e, 3),
+        ("K5 - e    (non-regular, Corollary 7.6)", K5e, 3),
+        ("K4 with one edge subdivided twice (tau=2; Thm 7.2(c) gives k>=5)", sub, 4),
     ]
     for name, G, kmax in cases:
         print(f"{name}\n    {profile(G, kmax)}")

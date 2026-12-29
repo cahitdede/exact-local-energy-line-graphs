@@ -1,4 +1,4 @@
-"""Section 7: Chang graphs, L(K6 - e), the octahedron, and Rada's adjusted local energy."""
+"""Section 8: Chang graphs, L(K6 - e), the octahedron, and Rada's adjusted local energy."""
 import os
 import sys
 from collections import Counter

@@ -1,7 +1,7 @@
 """Core routines for the paper
 
     C. Dede and K. M. Popat,
-    "Exact local energies of line graphs and their iterates".
+    "Local energies of line graphs and their iterates".
 
 Notation (as in the paper)
 --------------------------
@@ -11,7 +11,7 @@ Q(H)            signless Laplacian D(H) + A(H)
 phi(q)          (2 - q)_+
 Dtilde(H)       sum_i phi(q_i(H)) over all n eigenvalues of Q(H)
 
-Identities used (Lemma 2.3, Lemma 2.4 and Theorem 3.2 of the paper)
+Identities used (Lemma 2.2, Lemma 2.3 and Theorem 3.2 of the paper)
     E(L(H))            = 4(m - n) + 2 Dtilde(H)
     ell_{L(H)}(v_f)    = 4 - 2 [Dtilde(H - f) - Dtilde(H)]
 """
@@ -65,13 +65,13 @@ def dtilde(H: nx.Graph) -> float:
 
 
 def line_graph_energy_via_Q(H: nx.Graph) -> float:
-    """Lemma 2.3: E(L(H)) = 4(m - n) + 2 Dtilde(H)."""
+    """Lemma 2.2: E(L(H)) = 4(m - n) + 2 Dtilde(H)."""
     n, m = H.number_of_nodes(), H.number_of_edges()
     return 4.0 * (m - n) + 2.0 * dtilde(H)
 
 
 def line_local_energy_via_Q(H: nx.Graph, f) -> float:
-    """Lemma 2.4: ell_{L(H)}(v_f) = 4 - 2[Dtilde(H - f) - Dtilde(H)]."""
+    """Lemma 2.3: ell_{L(H)}(v_f) = 4 - 2[Dtilde(H - f) - Dtilde(H)]."""
     Hf = H.copy()
     Hf.remove_edge(*f)
     return 4.0 - 2.0 * (dtilde(Hf) - dtilde(H))
@@ -158,7 +158,7 @@ def line_local_energy_secular(H: nx.Graph, f) -> float:
 
 
 # ----------------------------------------------------------------------------
-# Theorem 4.3: 1-walk-regular graphs, exact secular polynomial from spectrum
+# Theorem 4.2: 1-walk-regular graphs, exact secular polynomial from spectrum
 # ----------------------------------------------------------------------------
 def secular_polynomial_from_weights(thetas, cs):
     """Monic numerator of 1 + sum c_j/(mu - theta_j) (exact sympy input)."""
@@ -194,7 +194,7 @@ def drg_quotient_matrix(b, c):
 
 
 def drg_secular_polynomial(b, c):
-    """Proposition 4.7: exact secular polynomial S(mu) of a distance-regular graph with
+    """Corollary 6.2: exact secular polynomial S(mu) of a distance-regular graph with
     intersection array {b_0,...,b_{d-1}; c_1,...,c_d}:
         F(mu) = 1 + 2[R_00(mu - k) + R_10(mu - k)],  R = (zI - M)^{-1}.
     Returns (S, active distinct Q-eigenvalues as exact algebraic numbers)."""

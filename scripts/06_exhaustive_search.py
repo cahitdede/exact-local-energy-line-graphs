@@ -1,4 +1,4 @@
-"""Proposition 7.5: exhaustive search for connected graphs with constant local energy
+"""Section 8: exhaustive search for connected graphs with constant local energy
 that are not walk-regular.
 
 Orders 2..7 use the networkx graph atlas. Orders 8 and 9 read graph6 files produced by

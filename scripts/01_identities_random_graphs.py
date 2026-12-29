@@ -1,8 +1,8 @@
-"""Lemma 2.3, Lemma 2.4 and Theorem 3.2 versus the definition, on random graphs.
+"""Lemma 2.2, Lemma 2.3 and Theorem 3.2 versus the definition, on random graphs.
 
 For every edge f of H the local energy of L(H) at v_f is computed three ways:
   (1) directly, E(L(H)) - E(L(H) - v_f), from adjacency eigenvalues;
-  (2) by Lemma 2.4, 4 - 2[Dtilde(H - f) - Dtilde(H)];
+  (2) by Lemma 2.3, 4 - 2[Dtilde(H - f) - Dtilde(H)];
   (3) by Theorem 3.2, from the roots of the rank-one secular equation.
 """
 import os
@@ -31,7 +31,7 @@ def main(seed=1, trials=60):
             err_sec = max(err_sec, abs(d - le.line_local_energy_secular(H, f)))
             count += 1
     print(f"edges tested: {count}")
-    print(f"max |direct - Lemma 2.4|   = {err_lemma:.3e}")
+    print(f"max |direct - Lemma 2.3|   = {err_lemma:.3e}")
     print(f"max |direct - Theorem 3.2| = {err_sec:.3e}")
 
     err_E = 0.0
@@ -42,7 +42,7 @@ def main(seed=1, trials=60):
             continue
         E_direct = le.energy(nx.to_numpy_array(nx.line_graph(H)))
         err_E = max(err_E, abs(E_direct - le.line_graph_energy_via_Q(H)))
-    print(f"Lemma 2.3 (E(L(H)) = 4(m-n) + 2 Dtilde(H)), 200 random graphs incl. m < n "
+    print(f"Lemma 2.2 (E(L(H)) = 4(m-n) + 2 Dtilde(H)), 200 random graphs incl. m < n "
           f"and bipartite components: max error = {err_E:.3e}")
 
 

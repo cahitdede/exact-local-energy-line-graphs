@@ -1,0 +1,34 @@
+Table 3: closed forms in terms of the roots mu_1 < mu_2 < ... of S_G
+   K4             char. poly of That / S_G = 1;  closed form error 0.0e+00
+   K33            char. poly of That / S_G = mu;  closed form error 0.0e+00
+   Petersen       char. poly of That / S_G = 1;  closed form error 0.0e+00
+   cube           char. poly of That / S_G = mu;  closed form error 4.4e-16
+   Heawood        char. poly of That / S_G = mu;  closed form error 0.0e+00
+   Pappus         char. poly of That / S_G = mu;  closed form error 0.0e+00
+   Coxeter        char. poly of That / S_G = 1;  closed form error 4.4e-16
+   Tutte 8-cage   char. poly of That / S_G = mu;  closed form error 0.0e+00
+   dodecahedron   char. poly of That / S_G = 1;  closed form error 4.4e-16
+   Desargues      char. poly of That / S_G = mu;  closed form error 0.0e+00
+   Tutte 12-cage  char. poly of That / S_G = mu;  closed form error 4.4e-16
+   Biggs-Smith    char. poly of That / S_G = 1;  closed form error 8.9e-16
+   Foster         char. poly of That / S_G = mu;  closed form error 8.9e-16
+Equation (8), cubic of a strongly regular graph: True
+Theorem 6.3: feasible parameters with r + tau < 4 (r <= 60, K_{p,p} omitted):
+   [(5, 2, 0, 1), (6, 4, 2, 4), (9, 4, 1, 2), (9, 6, 3, 6), (10, 3, 0, 1), (13, 6, 2, 3), (15, 6, 1, 3), (16, 5, 0, 2)]
+   K22             (4,2,0,2): ell = 1.1715728753  (direct [1.1715728753, 1.1715728753])
+   C5              (5,2,0,1): ell = 2.0000000000  (direct [2.0000000000, 2.0000000000])
+   K33             (6,3,0,3): ell = 2.8768943744  (direct [2.8768943744, 2.8768943744])
+   K44             (8,4,0,4): ell = 4.0000000000  (direct [4.0000000000, 4.0000000000])
+   K222            (6,4,2,4): ell = 2.7199530662  (direct [2.7199530662, 2.7199530662])
+   K333            (9,6,3,6): ell = 4.0000000000  (direct [4.0000000000, 4.0000000000])
+   K3xK3           (9,4,1,2): ell = 2.5968757626  (direct [2.5968757626, 2.5968757626])
+   Petersen        (10,3,0,1): ell = 3.0214228564  (direct [3.0214228564, 3.0214228564])
+   folded 5-cube   (16,5,0,2): ell = 3.2052350259  (direct [3.2052350259, 3.2052350259])
+   Paley 13        (13,6,2,3): ell = 4.0000000000  (direct [4.0000000000, 4.0000000000])
+   compl. of T(6)  (15,6,1,3): ell = 4.0000000000  (direct [4.0000000000, 4.0000000000])
+   9 - sqrt(41) = 2.5968757625671515
+Example 6.4: Moebius-Kantor graph, distance-regular: False
+   orbit sizes: [1, 3, 6, 2, 3, 1]   That = [[1, 1, 0, 0, 0, 0], [1, 3, 2, 0, 0, 0], [0, 1, 3, 1, 1, 0], [0, 0, 3, 3, 0, 0], [0, 0, 2, 0, 3, 1], [0, 0, 0, 0, 3, 3]]
+   char. poly of That: mu*(mu**5 - 16*mu**4 + 94*mu**3 - 248*mu**2 + 284*mu - 108)
+   char. poly of T   : mu*(mu - 6)*(mu - 4)*(mu - 2)*(mu**2 - 6*mu + 6)
+   ell = 2.4052642011, closed form 2.4052642011, direct [2.4052642011, 2.4052642011]

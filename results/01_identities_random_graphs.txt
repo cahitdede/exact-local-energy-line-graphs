@@ -1,4 +1,4 @@
 edges tested: 608
-max |direct - Lemma 2.4|   = 2.842e-14
+max |direct - Lemma 2.3|   = 2.842e-14
 max |direct - Theorem 3.2| = 2.842e-14
-Lemma 2.3 (E(L(H)) = 4(m-n) + 2 Dtilde(H)), 200 random graphs incl. m < n and bipartite components: max error = 2.132e-14
+Lemma 2.2 (E(L(H)) = 4(m-n) + 2 Dtilde(H)), 200 random graphs incl. m < n and bipartite components: max error = 2.132e-14

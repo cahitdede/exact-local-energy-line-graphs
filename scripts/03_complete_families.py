@@ -1,4 +1,4 @@
-"""Theorems 5.1, 5.2, Proposition 5.3, Theorem 5.4, Remark 4.5 and Example 4.6."""
+"""Theorems 5.1 and 5.2, Corollary 7.5, Example 4.3, and two supplementary checks."""
 import os
 import sys
 from collections import Counter
@@ -71,7 +71,7 @@ def predicted_spectrum(n, k):
 
 
 def proposition_5_3():
-    print("Proposition 5.3: spectrum of L^k(K_n)")
+    print("Supplementary (known result, Sachs; Ramane et al.): spectrum of L^k(K_n)")
     for n, k in [(4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3), (6, 2), (6, 3), (7, 2)]:
         H = le.iterated_line_graph(nx.complete_graph(n), k)
         got = Counter(np.round(np.linalg.eigvalsh(nx.to_numpy_array(H)), 6))
@@ -80,7 +80,7 @@ def proposition_5_3():
 
 
 def theorem_5_4():
-    print("Theorem 5.4: L^k(K_n) local energies")
+    print("Corollary 7.5: L^k(K_n) local energies")
     for n in range(3, 8):
         vals = []
         for k in range(1, 5):
@@ -97,11 +97,11 @@ def theorem_5_4():
 
 
 def examples():
-    print("Example 4.6: G = L(K_6) = T(6), srg(15,8,4,4)")
+    print("Supplementary: G = L(K_6) = T(6), srg(15,8,4,4)")
     th, cs = le.one_walk_regular_weights(8, 15, [(8, 1), (2, 5), (-2, 9)])
     S, _ = le.secular_polynomial_from_weights(th, cs)
     print("   S =", S.as_expr(), " roots:", [round(float(sp.re(z)), 6) for z in S.nroots()])
-    print("Remark 4.5: triangular prism K_3 x K_2")
+    print("Example 4.3: triangular prism K_3 x K_2")
     Pr = nx.circular_ladder_graph(3)
     vals = le.line_local_energies_via_Q(Pr)
     tri = [f for f in Pr.edges() if (f[0] < 3) == (f[1] < 3)]

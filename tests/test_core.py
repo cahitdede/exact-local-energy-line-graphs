@@ -55,3 +55,18 @@ def test_K6_minus_e_constant_and_nonregular():
     assert max(abs(v - 4) for v in vals) < 1e-9
     L = nx.line_graph(G)
     assert len(set(d for _, d in L.degree())) == 2
+
+
+def test_strongly_regular_folded_5_cube():
+    G = nx.Graph([(i, i ^ s) for i in range(16) for s in (1, 2, 4, 8, 15)])
+    vals = list(le.line_local_energies_via_Q(G).values())
+    root = min(float(sp.re(z)) for z in sp.Poly(le.mu**3 - 16 * le.mu**2 + 68 * le.mu - 72, le.mu).nroots())
+    assert max(abs(v - 2 * root) for v in vals) < 1e-9
+
+
+@pytest.mark.parametrize("seed", range(5))
+def test_second_line_graph_of_cubic_graph(seed):
+    """Proposition 7.3."""
+    G = nx.random_regular_graph(3, 10, seed=seed)
+    vals = le.line_local_energies_via_Q(le.iterated_line_graph(G, 1)).values()
+    assert min(vals) < 4 - 1e-6

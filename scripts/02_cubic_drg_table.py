@@ -1,8 +1,8 @@
-"""Table 1 and Table 2: the thirteen cubic distance-regular graphs.
+"""Table 2 and Table 3: the thirteen cubic distance-regular graphs.
 
 The secular polynomial S_G and the local energy of L(G) are computed EXACTLY from
-the intersection array alone (Theorem 4.3 and Proposition 4.7); for the twelve graphs that
-are constructed explicitly the value is cross-checked against Lemma 2.4 on the graph.
+the intersection array alone (Theorem 4.2 and Corollary 6.2); for the twelve graphs that
+are constructed explicitly the value is cross-checked against Lemma 2.3 on the graph.
 """
 import itertools
 import os
@@ -36,7 +36,7 @@ GRAPHS = {
                                        -27, 21, 57, 11, -21, -57, 59, -17], 7),
     "Foster": nx.LCF_graph(90, [17, -9, 37, -37, 9, -17], 15),
 }
-# Biggs-Smith graph: only its intersection array is used (Theorem 4.3 needs nothing else).
+# Biggs-Smith graph: only its intersection array is used (Corollary 6.2 needs nothing else).
 ARRAYS = {"Biggs-Smith": ([3, 2, 2, 2, 1, 1, 1], [1, 1, 1, 1, 1, 1, 3])}
 ORDER = ["K4", "K33", "Petersen", "Cube Q3", "Heawood", "Pappus", "Coxeter", "Tutte 8-cage",
          "Dodecahedron", "Desargues", "Tutte 12-cage", "Biggs-Smith", "Foster"]

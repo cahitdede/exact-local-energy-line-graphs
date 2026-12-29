@@ -2,8 +2,7 @@
 
 Verification code for the paper
 
-> **C. Dede and K. M. Popat**, *Exact local energies of line graphs and their iterates*
-> (submitted).
+> **C. Dede and K. M. Popat**, *Local energies of line graphs and their iterates*.
 
 The local energy of a graph `G` at a vertex `v` is `E(G) - E(G - v)`, where `E` is the
 adjacency energy. Every computation reported in the paper is reproduced by the scripts below.
@@ -13,7 +12,7 @@ numerical checks use NumPy with errors of order `1e-13`.
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/exact-local-energy-line-graphs.git
+git clone https://github.com/cahitdede/exact-local-energy-line-graphs.git
 cd exact-local-energy-line-graphs
 python -m pip install -r requirements.txt
 ```
@@ -34,20 +33,21 @@ python -m pytest tests   # quick consistency tests (about 10 s)
 
 | Paper | Script | Output |
 |---|---|---|
-| Lemma 2.3 (`E(L(H)) = 4(m-n) + 2 Phi(H)`), Lemma 2.4, Theorem 3.2 | `scripts/01_identities_random_graphs.py` | `results/01_identities_random_graphs.txt` |
-| Theorem 4.3, Proposition 4.7, Tables 1 and 2 (13 cubic distance-regular graphs) | `scripts/02_cubic_drg_table.py` | `results/02_cubic_drg_table.txt` |
-| Remark 4.5 (prism), Example 4.6 (`T(6)`), Theorems 5.1, 5.2, Proposition 5.3, Theorem 5.4 | `scripts/03_complete_families.py` | `results/03_complete_families.txt` |
-| Theorem 6.2, Remark 6.3, Corollary 6.6 | `scripts/04_eventual_saturation.py` | `results/04_eventual_saturation.txt` |
-| Examples 7.2, 7.3 (Chang graphs), 7.4 (`L(K6-e)`), Remark 7.6 | `scripts/05_symmetry_examples.py` | `results/05_symmetry_examples.txt` |
-| Proposition 7.5 (exhaustive search, orders 2-9; line graphs of graphs on at most 8 vertices) | `scripts/06_exhaustive_search.py` | `results/06_exhaustive_search.txt` |
+| Lemma 2.2, Lemma 2.3, Theorem 3.2 | `scripts/01_identities_random_graphs.py` | `results/01_identities_random_graphs.txt` |
+| Corollary 6.2, Tables 2 and 3 (cubic distance-regular graphs) | `scripts/02_cubic_drg_table.py` | `results/02_cubic_drg_table.txt` |
+| Example 4.3, Theorems 5.1 and 5.2, Corollary 7.5 | `scripts/03_complete_families.py` | `results/03_complete_families.txt` |
+| Theorem 7.2, Proposition 7.3, Remark 7.4, Corollary 7.6 | `scripts/04_eventual_saturation.py` | `results/04_eventual_saturation.txt` |
+| Example 8.1 (Chang graphs), Example 8.2 (`L(K6-e)`), Remark 8.5 | `scripts/05_symmetry_examples.py` | `results/05_symmetry_examples.txt` |
+| Section 8, computer search (orders 2-9; line graphs of graphs on at most 8 vertices) | `scripts/06_exhaustive_search.py` | `results/06_exhaustive_search.txt` |
+| Theorem 6.1, Theorem 6.3 and Table 1 (strongly regular graphs), Table 3 formulas, Example 6.4 | `scripts/07_equitable_and_srg.py` | `results/07_equitable_and_srg.txt` |
 
 ## Package layout
 
 ```
 localenergy/core.py   energy, local energies, signless Laplacian, Phi(H),
                       rank-one secular equation (Theorem 3.2),
-                      1-walk-regular weights (Lemma 4.2, Theorem 4.3),
-                      distance-regular secular polynomial from the intersection array (Prop. 4.7)
+                      1-walk-regular weights (Lemma 4.1, Theorem 4.2),
+                      distance-regular secular polynomial from the intersection array (Corollary 6.2)
 scripts/              one script per group of results (table above)
 tests/                pytest checks of the main identities and closed forms
 data/                 graph6 files of all connected graphs of order 8 and 9
